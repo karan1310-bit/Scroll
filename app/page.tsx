@@ -10,9 +10,9 @@ export default function Page() {
         mobile="https://osmo.b-cdn.net/resource-media/image-sequence-demo/mobile/mobile"
         frames={120}
         beats={[
-          { text: "Opening line", from: 0, to: 0.25 },
-          { text: "Middle line", from: 0.35, to: 0.65 },
-          { text: "Closing line", from: 0.8 },
+          { text: "Above the noise", from: 0, to: 0.25 },
+          { text: "Every scroll moves the camera", from: 0.35, to: 0.65 },
+          { text: "You set the pace", from: 0.8 },
         ]}
       />
       <footer className="grid h-[60svh] place-items-center">
